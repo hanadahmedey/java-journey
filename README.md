@@ -1,1 +1,2 @@
 # java-journey
+A comprehensive journey into Java programming. This repository captures my progress, practice exercises, and projects as I explore Java fundamentals, object-oriented programming, data structures, algorithms, and real-world applications. It serves both as a personal roadmap to mastering Java and as a resource for others who want to follow along, learn, and build with the power of the JVM.
